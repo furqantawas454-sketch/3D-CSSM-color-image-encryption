@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Correlation between colour channels of the same pixel, before and after encryption. The joint RGB treatment removes the strong inter-channel dependence of the plain images.}\label{tab:cross}
+\begin{tabular}{lcrrrrrr}
+\toprule
+Image & Size & \multicolumn{3}{c}{Plain (RG, RB, GB)} & \multicolumn{3}{c}{Cipher (RG, RB, GB)} \\
+\midrule
+Peppers & 256 & 0.2716 & 0.3981 & 0.8516 & 0.0017 & 0.0041 & 0.0015 \\
+Baboon & 256 & 0.3120 & 0.0940 & 0.8200 & 0.0022 & 0.0041 & $-$0.0044 \\
+Airplane & 256 & 0.9350 & 0.8488 & 0.9546 & $-$0.0039 & $-$0.0004 & 0.0055 \\
+Fruits & 256 & 0.7328 & 0.5738 & 0.7160 & $-$0.0038 & $-$0.0020 & $-$0.0014 \\
+Peppers & 512 & 0.2752 & 0.3952 & 0.8379 & $-$0.0011 & 0.0005 & 0.0014 \\
+Baboon & 512 & 0.3824 & 0.1568 & 0.8215 & $-$0.0052 & 0.0007 & 0.0011 \\
+Airplane & 512 & 0.9327 & 0.8508 & 0.9480 & 0.0035 & 0.0005 & 0.0011 \\
+Fruits & 512 & 0.7353 & 0.5767 & 0.7176 & $-$0.0021 & 0.0018 & 0.0003 \\
+\bottomrule
+\end{tabular}
+\end{table}

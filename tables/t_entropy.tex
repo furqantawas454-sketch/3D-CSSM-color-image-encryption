@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Shannon entropy of the plain images (channel average) and of the cipher images (per channel), with values reported for recent schemes. The ideal value is 8; for a truly random $256\times256$ channel the expected value is about 7.9972 and for $512\times512$ about 7.9993.}\label{tab:entropy}
+\begin{tabular}{lcrrrrr}
+\toprule
+Image & Size & Plain & R & G & B & Average \\
+\midrule
+Peppers & 256 & 7.3235 & 7.9969 & 7.9974 & 7.9970 & 7.9971 \\
+Baboon & 256 & 7.5624 & 7.9974 & 7.9973 & 7.9974 & 7.9974 \\
+Airplane & 256 & 6.6145 & 7.9975 & 7.9971 & 7.9971 & 7.9972 \\
+Fruits & 256 & 7.4145 & 7.9969 & 7.9977 & 7.9973 & 7.9973 \\
+Peppers & 512 & 7.2978 & 7.9993 & 7.9993 & 7.9993 & 7.9993 \\
+Baboon & 512 & 7.6573 & 7.9994 & 7.9994 & 7.9994 & 7.9994 \\
+Airplane & 512 & 6.6081 & 7.9993 & 7.9992 & 7.9994 & 7.9993 \\
+Fruits & 512 & 7.3739 & 7.9994 & 7.9992 & 7.9992 & 7.9993 \\
+\midrule
+Peppers, Zhou et al. \cite{zhou2025} & 512 & -- & 7.9993 & 7.9994 & 7.9992 & 7.9993 \\
+Peppers, Alexan et al. \cite{alexan2025} & 256 & -- & -- & -- & -- & 7.99878 \\
+Peppers, Yang et al. \cite{yang2025} & -- & -- & -- & -- & -- & 7.9992 \\
+Sun and Wu \cite{sunwu2025} & -- & -- & 7.9993 & 7.9993 & 7.9993 & 7.9993 \\
+Panwar et al. \cite{panwar2024} (avg.) & 256 & -- & -- & -- & -- & 7.9992 \\
+Tao et al. \cite{tao2025} (avg.) & -- & -- & -- & -- & -- & 7.9994 \\
+Wang et al. \cite{wang2026} (avg.) & -- & -- & -- & -- & -- & 7.9982 \\
+\bottomrule
+\end{tabular}
+\end{table}

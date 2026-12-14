@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{NPCR and UACI between the cipher images of an image and of a copy in which one randomly chosen colour value was changed by one (100 trials per image, same key and nonce).}\label{tab:npcr}
+\begin{tabular}{lcrrrcr}
+\toprule
+Image & Size & NPCR mean & NPCR min & UACI mean & UACI range & Bits (\%) \\
+\midrule
+Peppers & 256 & 99.6087 & 99.5677 & 33.4859 & 33.3582--33.6205 & 50.00 \\
+Baboon & 256 & 99.6087 & 99.5824 & 33.4471 & 33.2970--33.5745 & 50.00 \\
+Airplane & 256 & 99.6088 & 99.5667 & 33.4569 & 33.3433--33.5728 & 50.01 \\
+Fruits & 256 & 99.6092 & 99.5819 & 33.4646 & 33.3573--33.5557 & 50.00 \\
+Peppers & 512 & 99.6084 & 99.5907 & 33.4545 & 33.3838--33.5310 & 50.00 \\
+Baboon & 512 & 99.6093 & 99.5861 & 33.4750 & 33.4005--33.5383 & 50.00 \\
+Airplane & 512 & 99.6086 & 99.5922 & 33.4615 & 33.3984--33.5247 & 50.00 \\
+Fruits & 512 & 99.6092 & 99.5902 & 33.4700 & 33.4169--33.5236 & 50.00 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Critical NPCR values: 99.5693\% ($256$) and 99.5893\% ($512$) at $\alpha=0.05$; 99.5341\% and 99.5717\% at $\alpha=0.001$. UACI at $\alpha=0.05$: [33.2824, 33.6447]\% ($256$) and [33.3730, 33.5541]\% ($512$).}
+\end{table}

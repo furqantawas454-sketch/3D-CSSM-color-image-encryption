@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Ablation on Peppers ($256\times256$, 30 one-value changes). The backward pass is what gives full plaintext sensitivity; removing the permutation or the perturbation leaves these statistics unchanged (see the text for their roles).}\label{tab:ablation}
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & NPCR mean & NPCR min & UACI mean & mean $|r_H|$ & Entropy \\
+\midrule
+Full scheme & 99.6096 & 99.5722 & 33.4910 & 0.0045 & 7.9971 \\
+without permutation & 99.6118 & 99.5870 & 33.4625 & 0.0018 & 7.9972 \\
+without backward pass & 43.2523 & 0.8255 & 14.5264 & 0.0054 & 7.9972 \\
+without perturbation & 99.6084 & 99.5672 & 33.4631 & 0.0027 & 7.9969 \\
+\bottomrule
+\end{tabular}
+\end{table}

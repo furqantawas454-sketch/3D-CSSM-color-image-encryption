@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Running time of the proposed scheme (mean of three runs). The key schedule is done once per key, nonce and image size; the throughput counts the schedule and the encryption together.}\label{tab:speed}
+\begin{tabular}{lrrrr}
+\toprule
+Size & Schedule (s) & Encryption (s) & Decryption (s) & MB/s \\
+\midrule
+256$\times$256 & 0.0253 & 0.0207 & 0.0201 & 4.08 \\
+512$\times$512 & 0.1086 & 0.1355 & 0.1142 & 3.07 \\
+1024$\times$1024 & 0.5172 & 0.7485 & 0.5620 & 2.37 \\
+2048$\times$2048 & 2.1168 & 2.6063 & 2.4488 & 2.54 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Intel(R) Xeon(R) Processor @ 2.10GHz, single thread, Python 3.13.18 with NumPy and Numba. The $2048\times2048$ image is Kodim23 enlarged by bicubic interpolation and is used only for timing.}
+\end{table}

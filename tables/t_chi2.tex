@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Chi-square statistic of the R, G and B histograms of the cipher images (255 degrees of freedom). Values below the critical value mean the histogram cannot be told apart from a uniform one.}\label{tab:chi2}
+\begin{tabular}{lcrrr}
+\toprule
+Image & Size & R & G & B \\
+\midrule
+Peppers & 256 & 284.37 & 233.71 & 270.45 \\
+Baboon & 256 & 239.74 & 247.93 & 232.88 \\
+Airplane & 256 & 229.62 & 267.97 & 261.88 \\
+Fruits & 256 & 281.95 & 206.91 & 245.59 \\
+Peppers & 512 & 267.30 & 260.18 & 252.77 \\
+Baboon & 512 & 210.40 & 230.17 & 225.47 \\
+Airplane & 512 & 247.09 & 299.40$^{\dagger}$ & 214.34 \\
+Fruits & 512 & 230.40 & 294.40$^{\dagger}$ & 283.39 \\
+Black & 512 & 197.55 & 283.37 & 294.88$^{\dagger}$ \\
+White & 512 & 287.15 & 241.16 & 252.68 \\
+Gradient & 512 & 240.48 & 248.14 & 260.26 \\
+Checkerboard & 512 & 259.90 & 288.85 & 261.47 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Critical values: $\chi^2_{0.05}(255)=293.25$, $\chi^2_{0.01}(255)=310.46$. $^{\dagger}$Above the 5\% value but below the 1\% value. With 36 channel tests about 1.8 values above the 5\% line are expected even for a perfect random source; none exceeds the 1\% value.}
+\end{table}

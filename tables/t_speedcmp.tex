@@ -1,0 +1,15 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Encryption time in seconds compared with values reported for recent schemes. For our scheme the time includes the key schedule and the encryption.}\label{tab:speedcmp}
+\begin{tabular}{llrr}
+\toprule
+Scheme & Platform & $256\times256$ & $512\times512$ \\
+\midrule
+Zhou et al. \cite{zhou2025} & MATLAB, R9-7940HX 2.4 GHz & 0.7711 & 3.0342 \\
+Alexan et al. \cite{alexan2025} & Mathematica, Core i7 & 0.1602 & 0.4851 \\
+\textbf{Proposed} & Python/Numba & \textbf{0.0460} & \textbf{0.2441} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Times come from different software and hardware and are only a rough guide.}
+\end{table}

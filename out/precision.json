@@ -1,0 +1,70 @@
+{
+ "cycles": {
+  "5": {
+   "cycle_mean": 9883.0,
+   "cycle_min": 1600,
+   "cycle_max": 12644,
+   "transient_mean": 1616.25,
+   "state_space_log2": 15,
+   "random_map_expect": 113.43704645795302,
+   "random_perm_expect": 16384.5,
+   "henon_cycle_mean": 8.8,
+   "henon_cycle_max": 16
+  },
+  "6": {
+   "cycle_mean": 7177.55,
+   "cycle_min": 4779,
+   "cycle_max": 7358,
+   "transient_mean": 69379.25,
+   "state_space_log2": 18,
+   "random_map_expect": 320.84841915276803,
+   "random_perm_expect": 131072.5,
+   "henon_cycle_mean": 36.8,
+   "henon_cycle_max": 59
+  },
+  "7": {
+   "cycle_mean": 144453.0,
+   "cycle_min": 144453,
+   "cycle_max": 144453,
+   "transient_mean": 205546.95,
+   "state_space_log2": 21,
+   "random_map_expect": 907.4963716636241,
+   "random_perm_expect": 1048576.5,
+   "henon_cycle_mean": 13.95,
+   "henon_cycle_max": 27
+  },
+  "8": {
+   "cycle_mean": 796405.2,
+   "cycle_min": 595473,
+   "cycle_max": 1600134,
+   "transient_mean": 907544.85,
+   "state_space_log2": 24,
+   "random_map_expect": 2566.7873532221442,
+   "random_perm_expect": 8388608.5,
+   "henon_cycle_mean": 112.05,
+   "henon_cycle_max": 188
+  }
+ },
+ "distinct": {
+  "6_False": {
+   "T": 1048576,
+   "distinct_final": 11422,
+   "fraction_of_space": 0.04357147216796875
+  },
+  "6_True": {
+   "T": 1048576,
+   "distinct_final": 257349,
+   "fraction_of_space": 0.9817085266113281
+  },
+  "8_False": {
+   "T": 67108864,
+   "distinct_final": 1811964,
+   "fraction_of_space": 0.1080014705657959
+  },
+  "8_True": {
+   "T": 67108864,
+   "distinct_final": 16471026,
+   "fraction_of_space": 0.9817496538162231
+  }
+ }
+}

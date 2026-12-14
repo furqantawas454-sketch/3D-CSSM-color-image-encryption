@@ -1,0 +1,11 @@
+fixed points: 163 {'0': 0, '1': 0, '2': 163, '3': 0}
+{
+ "sensitivity": {
+  "delta0": 1e-10,
+  "first_n_dist_gt_0.1": 8
+ },
+ "detJ": {
+  "max_abs_dev": 4.75175454539567e-14,
+  "n_points": 10000
+ }
+}

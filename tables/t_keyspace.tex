@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Key space of the proposed scheme compared with recent chaos-based colour image ciphers. Our value counts only the key changes that we verified to produce a completely different cipher image (Table~\ref{tab:keysens}).}\label{tab:keyspace}
+\begin{tabular}{ll}
+\toprule
+Scheme & Key space \\
+\midrule
+Panwar et al. \cite{panwar2024} & $2^{128}$ \\
+Tao et al. \cite{tao2025} & $2^{192}$ \\
+Zhou et al. \cite{zhou2025} & $2^{256}$ \\
+Sun and Wu \cite{sunwu2025} & $\approx 2^{309}$ \\
+Wang et al. \cite{wang2026} & $2^{384}$ \\
+{\.I}nce et al. \cite{ince2024} & $2^{800}$ \\
+\textbf{Proposed} & $\mathbf{\approx 2^{356}}$ (+ 128-bit public nonce) \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize The nonce is public and is not counted. Values for other schemes are copied as reported.}
+\end{table}

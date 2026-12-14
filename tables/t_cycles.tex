@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Cycle and transient lengths of 3D-CSSM with $N$-bit state variables and no perturbation, compared with a random map on the same state space and a quantised 3D H\'enon map. The conservative map keeps much longer cycles than both.}\label{tab:cycles}
+\begin{tabular}{crrrrr}
+\toprule
+$N$ & states & mean cycle & mean transient & random map & 3D H\'enon cycle \\
+\midrule
+5 & $2^{15}$ & 9883 & 1616 & 113 & 8.8 \\
+6 & $2^{18}$ & 7178 & 69379 & 321 & 36.8 \\
+7 & $2^{21}$ & 144453 & 205547 & 907 & 13.9 \\
+8 & $2^{24}$ & 796405 & 907545 & 2567 & 112.0 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Means over 20 random initial states, Brent's algorithm. ``Random map'' is $\sqrt{\pi S/8}$ for $S$ states. With the key-driven perturbation the output can only repeat after the perturbation sequence repeats, i.e.\ after at least $16\cdot2^{64}$ iterations (Proposition~\ref{prop:period}).}
+\end{table}

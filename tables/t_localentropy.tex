@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\caption{Local Shannon entropy of the cipher images (30 random non-overlapping blocks of 1936 pixels per channel). Every channel of every image falls inside the acceptance interval of a truly random image.}\label{tab:localentropy}
+\begin{tabular}{lcrrrc}
+\toprule
+Image & Size & R & G & B & Pass ($\alpha=0.05$) \\
+\midrule
+Peppers & 256 & 7.90183 & 7.90183 & 7.90187 & Yes \\
+Baboon & 256 & 7.90283 & 7.90201 & 7.90145 & Yes \\
+Airplane & 256 & 7.90372 & 7.90459 & 7.90362 & Yes \\
+Fruits & 256 & 7.89991 & 7.90110 & 7.90040 & Yes \\
+Peppers & 512 & 7.90112 & 7.90049 & 7.90252 & Yes \\
+Baboon & 512 & 7.90467 & 7.90424 & 7.90517 & Yes \\
+Airplane & 512 & 7.90329 & 7.90020 & 7.90191 & Yes \\
+Fruits & 512 & 7.90452 & 7.89902 & 7.90538 & Yes \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Acceptance interval for $\alpha=0.05$ from 3000 Monte-Carlo trials on random blocks: [7.89901, 7.90551]. None of the compared works reports local entropy for colour cipher images.}
+\end{table}

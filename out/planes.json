@@ -1,0 +1,38 @@
+{
+ "ab": {
+  "frac_hyper": 0.9849,
+  "frac_chaos": 0.0151,
+  "frac_regular": 0.0,
+  "min_l1": 1.1083828030499039
+ },
+ "ac": {
+  "frac_hyper": 0.985,
+  "frac_chaos": 0.015,
+  "frac_regular": 0.0,
+  "min_l1": 1.0325171311133083
+ },
+ "bc": {
+  "frac_hyper": 0.9832,
+  "frac_chaos": 0.0168,
+  "frac_regular": 0.0,
+  "min_l1": 0.7469866871519009
+ },
+ "ad": {
+  "frac_hyper": 0.9883,
+  "frac_chaos": 0.0117,
+  "frac_regular": 0.0,
+  "min_l1": 0.011675761692162242
+ },
+ "bd": {
+  "frac_hyper": 0.9875,
+  "frac_chaos": 0.0124,
+  "frac_regular": 0.0001,
+  "min_l1": 0.006102513350725169
+ },
+ "cd": {
+  "frac_hyper": 0.987,
+  "frac_chaos": 0.0129,
+  "frac_regular": 0.0001,
+  "min_l1": 0.0
+ }
+}

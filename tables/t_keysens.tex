@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Key sensitivity on Peppers ($512\times512$) when each key component is changed by $\Delta$. Encryption columns compare the two cipher images; decryption columns describe the result of decrypting with the changed key.}\label{tab:keysens}
+\begin{tabular}{lcrrrrr}
+\toprule
+Changed & $\Delta$ & Enc. NPCR & Enc. UACI & Bits (\%) & Dec. NPCR & Dec. entropy \\
+\midrule
+$x_0$ & $10^{-15}$ & 99.6003 & 33.4586 & 50.02 & 99.6108 & 7.9993 \\
+$y_0$ & $10^{-15}$ & 99.6094 & 33.4846 & 50.00 & 99.6124 & 7.9993 \\
+$z_0$ & $10^{-15}$ & 99.6085 & 33.4764 & 50.02 & 99.6096 & 7.9993 \\
+$a$ & $10^{-14}$ & 99.6194 & 33.4661 & 49.99 & 99.6007 & 7.9993 \\
+$b$ & $10^{-14}$ & 99.6104 & 33.4927 & 49.99 & 99.6175 & 7.9993 \\
+$c$ & $10^{-14}$ & 99.6048 & 33.4317 & 49.97 & 99.6099 & 7.9993 \\
+$d$ & $10^{-15}$ & 99.6070 & 33.4494 & 49.98 & 99.6143 & 7.9994 \\
+\midrule
+100 random keys, random component & as above & 99.6113 & 33.4689 & -- & -- & -- \\
+one nonce bit (16 positions) & -- & 99.6088 & 33.4842 & 50.01 & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\parbox{0.95\linewidth}{\scriptsize Ideal values: NPCR 99.6094\%, UACI 33.4635\%, bit change 50\%. A wrongly decrypted image with entropy close to 8 contains no visible information.}
+\end{table}

@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\caption{Results of our own chosen- and known-plaintext attacks on Peppers ($256\times256$). The attacker knows the algorithm and, in the worst case, reuses one nonce for all queries.}\label{tab:attack}
+\begin{tabular}{lll}
+\toprule
+Attack & Measured quantity & Result \\
+\midrule
+Codebook of 256 constant images & matched cipher bytes & 0.389\% (random: 0.391\%) \\
+\quad same attack on keystream XOR only & matched cipher bytes & 100.0\% \\
+One-voxel chosen plaintexts (50) & first / last changed position & $\le$1 / $\ge$196607 of 196608 \\
+XOR with cipher of all-zero image & NPCR to the plain image & 99.5956\% \\
+ & correlation with the plain image & $-$0.0043 \\
+Related plaintexts, $C\oplus C'$ & entropy (R/G/B) & 7.9972/7.9970/7.9972 \\
+\bottomrule
+\end{tabular}
+\end{table}
